@@ -1,0 +1,926 @@
+{
+    "Python": {
+        "Easy": [
+            {
+                "question": "Which keyword defines a function in Python?",
+                "options": {
+                    "A": "function",
+                    "B": "def",
+                    "C": "define",
+                    "D": "fun"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which data type is immutable?",
+                "options": {
+                    "A": "List",
+                    "B": "Dictionary",
+                    "C": "Tuple",
+                    "D": "Set"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which operator is used for exponentiation?",
+                "options": {
+                    "A": "**",
+                    "B": "^",
+                    "C": "//",
+                    "D": "%"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "What is the output of 10 // 3?",
+                "options": {
+                    "A": "3.33",
+                    "B": "4",
+                    "C": "1",
+                    "D": "3"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "Which function finds the length of a list?",
+                "options": {
+                    "A": "size()",
+                    "B": "len()",
+                    "C": "length()",
+                    "D": "count()"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which symbol starts a single-line comment?",
+                "options": {
+                    "A": "//",
+                    "B": "/*",
+                    "C": "#",
+                    "D": "--"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which method adds an element to the end of a list?",
+                "options": {
+                    "A": "append()",
+                    "B": "add()",
+                    "C": "push()",
+                    "D": "put()"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "What is the output of 5 % 2?",
+                "options": {
+                    "A": "2",
+                    "B": "0",
+                    "C": "2.5",
+                    "D": "1"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "Which keyword exits the current loop?",
+                "options": {
+                    "A": "continue",
+                    "B": "break",
+                    "C": "pass",
+                    "D": "skip"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which collection stores key-value pairs?",
+                "options": {
+                    "A": "List",
+                    "B": "Set",
+                    "C": "Dictionary",
+                    "D": "Tuple"
+                },
+                "answer": "C"
+            }
+        ],
+        "Medium": [
+            {
+                "question": "What is 'Python'[1:4]?",
+                "options": {
+                    "A": "Pyt",
+                    "B": "yth",
+                    "C": "ytho",
+                    "D": "tho"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "What is list(range(2, 9, 3))?",
+                "options": {
+                    "A": "[2, 5, 8]",
+                    "B": "[2, 5, 8, 9]",
+                    "C": "[3, 6, 9]",
+                    "D": "[2, 3, 4]"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "What does len(set([1, 2, 2, 3])) return?",
+                "options": {
+                    "A": "4",
+                    "B": "2",
+                    "C": "1",
+                    "D": "3"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "What is [x * x for x in range(4) if x % 2 == 1]?",
+                "options": {
+                    "A": "[1, 3]",
+                    "B": "[0, 4]",
+                    "C": "[1, 9]",
+                    "D": "[1, 4, 9]"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "What does {'a': 1}.get('b', 5) return?",
+                "options": {
+                    "A": "5",
+                    "B": "None",
+                    "C": "1",
+                    "D": "KeyError"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "What is the result of 'red,blue'.split(',')?",
+                "options": {
+                    "A": "('red', 'blue')",
+                    "B": "['red,blue']",
+                    "C": "['red', 'blue']",
+                    "D": "'redblue'"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which statement catches an invalid int('abc') conversion inside a try block?",
+                "options": {
+                    "A": "except TypeError:",
+                    "B": "except ValueError:",
+                    "C": "except KeyError:",
+                    "D": "except IndexError:"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "What is the value of a after a = [1, 2]; a.extend([3, 4])?",
+                "options": {
+                    "A": "[1, 2, [3, 4]]",
+                    "B": "[3, 4]",
+                    "C": "None",
+                    "D": "[1, 2, 3, 4]"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "Which expression creates a tuple containing only 7?",
+                "options": {
+                    "A": "(7)",
+                    "B": "[7]",
+                    "C": "(7,)",
+                    "D": "{7}"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "What does ' '.join(['learn', 'Python']) return?",
+                "options": {
+                    "A": "'learn Python'",
+                    "B": "'learnPython'",
+                    "C": "['learn Python']",
+                    "D": "'learn,Python'"
+                },
+                "answer": "A"
+            }
+        ],
+        "Hard": [
+            {
+                "question": "After a = [1]; b = a; b += [2], what is a?",
+                "options": {
+                    "A": "[1]",
+                    "B": "[1, 2]",
+                    "C": "[2]",
+                    "D": "None"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "What is -7 // 3 in Python?",
+                "options": {
+                    "A": "-2",
+                    "B": "2",
+                    "C": "-1",
+                    "D": "-3"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "After grid = [[0] * 2] * 2; grid[0][0] = 1, what is grid[1][0]?",
+                "options": {
+                    "A": "1",
+                    "B": "0",
+                    "C": "None",
+                    "D": "IndexError"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "What does list(zip([1, 2, 3], ['a'])) return?",
+                "options": {
+                    "A": "[(1, 'a'), (2, None), (3, None)]",
+                    "B": "[1, 'a']",
+                    "C": "[(1, 'a')]",
+                    "D": "ValueError"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "After it = iter([4, 5]); next(it), what does list(it) return?",
+                "options": {
+                    "A": "[4, 5]",
+                    "B": "[4]",
+                    "C": "[]",
+                    "D": "[5]"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "What is len({True, 1, 1.0, 2})?",
+                "options": {
+                    "A": "1",
+                    "B": "2",
+                    "C": "3",
+                    "D": "4"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "What does all([]) return?",
+                "options": {
+                    "A": "True",
+                    "B": "False",
+                    "C": "None",
+                    "D": "ValueError"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "After a = [3, 1]; b = a.sort(), what is b?",
+                "options": {
+                    "A": "[1, 3]",
+                    "B": "[3, 1]",
+                    "C": "None",
+                    "D": "True"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "When is a default argument such as items=[] created in a def statement?",
+                "options": {
+                    "A": "At each call",
+                    "B": "When the def statement runs",
+                    "C": "Only at the first call",
+                    "D": "When the function returns"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "What is [f() for f in [lambda: i for i in range(3)]]?",
+                "options": {
+                    "A": "[0, 1, 2]",
+                    "B": "[0, 0, 0]",
+                    "C": "[3, 3, 3]",
+                    "D": "[2, 2, 2]"
+                },
+                "answer": "D"
+            }
+        ]
+    },
+    "SQL": {
+        "Easy": [
+            {
+                "question": "Which SQL command retrieves data from a table?",
+                "options": {
+                    "A": "INSERT",
+                    "B": "SELECT",
+                    "C": "UPDATE",
+                    "D": "DELETE"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "What does SQL stand for?",
+                "options": {
+                    "A": "Structured Query Language",
+                    "B": "Simple Query Language",
+                    "C": "Standard Question Language",
+                    "D": "Sequential Query Language"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "Which command adds new records to a table?",
+                "options": {
+                    "A": "ADD",
+                    "B": "UPDATE",
+                    "C": "INSERT",
+                    "D": "CREATE"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which clause filters individual rows?",
+                "options": {
+                    "A": "ORDER BY",
+                    "B": "GROUP BY",
+                    "C": "FROM",
+                    "D": "WHERE"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "Which command modifies existing records?",
+                "options": {
+                    "A": "ALTER",
+                    "B": "UPDATE",
+                    "C": "MODIFY",
+                    "D": "CHANGE"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which constraint uniquely identifies each row and disallows NULL?",
+                "options": {
+                    "A": "PRIMARY KEY",
+                    "B": "FOREIGN KEY",
+                    "C": "DEFAULT",
+                    "D": "CHECK"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "Which expression counts all rows in a table?",
+                "options": {
+                    "A": "SUM(*)",
+                    "B": "TOTAL(*)",
+                    "C": "COUNT(*)",
+                    "D": "NUMBER(*)"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which clause sorts query results?",
+                "options": {
+                    "A": "SORT",
+                    "B": "GROUP BY",
+                    "C": "WHERE",
+                    "D": "ORDER BY"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "Which command removes selected rows from a table?",
+                "options": {
+                    "A": "DROP",
+                    "B": "DELETE",
+                    "C": "REMOVE",
+                    "D": "ERASE"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which JOIN returns only matching rows from both tables?",
+                "options": {
+                    "A": "INNER JOIN",
+                    "B": "LEFT JOIN",
+                    "C": "RIGHT JOIN",
+                    "D": "FULL OUTER JOIN"
+                },
+                "answer": "A"
+            }
+        ],
+        "Medium": [
+            {
+                "question": "Which clause filters groups after aggregation?",
+                "options": {
+                    "A": "WHERE",
+                    "B": "ORDER BY",
+                    "C": "HAVING",
+                    "D": "LIMIT"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which condition finds rows with a missing email?",
+                "options": {
+                    "A": "email = NULL",
+                    "B": "email IS NULL",
+                    "C": "email == NULL",
+                    "D": "email LIKE NULL"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which query returns each city only once?",
+                "options": {
+                    "A": "SELECT DISTINCT city FROM users",
+                    "B": "SELECT ALL city FROM users",
+                    "C": "SELECT city FROM users",
+                    "D": "SELECT COUNT(city) FROM users"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "Which join keeps all rows from the left table, even without a match?",
+                "options": {
+                    "A": "INNER JOIN",
+                    "B": "CROSS JOIN",
+                    "C": "RIGHT JOIN",
+                    "D": "LEFT JOIN"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "Which condition includes prices of both 10 and 20 and everything between them?",
+                "options": {
+                    "A": "price > 10 AND price < 20",
+                    "B": "price IN (10, 20)",
+                    "C": "price BETWEEN 10 AND 20",
+                    "D": "price < 10 OR price > 20"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which pattern matches names that begin with S?",
+                "options": {
+                    "A": "LIKE '%S'",
+                    "B": "LIKE 'S%'",
+                    "C": "LIKE '_S'",
+                    "D": "LIKE '%S%'"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which clause sorts a price column from highest to lowest?",
+                "options": {
+                    "A": "ORDER BY price DESC",
+                    "B": "ORDER BY price ASC",
+                    "C": "GROUP BY price",
+                    "D": "SORT price DOWN"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "For scores 10, NULL and 20, what does COUNT(score) return?",
+                "options": {
+                    "A": "3",
+                    "B": "30",
+                    "C": "1",
+                    "D": "2"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "Which constraint requires a non-NULL department ID to reference an existing department?",
+                "options": {
+                    "A": "DEFAULT",
+                    "B": "UNIQUE",
+                    "C": "FOREIGN KEY",
+                    "D": "CHECK (id > 0)"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which operation stacks two compatible query results and keeps duplicates?",
+                "options": {
+                    "A": "UNION",
+                    "B": "UNION ALL",
+                    "C": "INTERSECT",
+                    "D": "EXCEPT"
+                },
+                "answer": "B"
+            }
+        ],
+        "Hard": [
+            {
+                "question": "Table A has two rows with id=1. Table B has three rows with id=1. How many rows does an inner join on id produce?",
+                "options": {
+                    "A": "2",
+                    "B": "3",
+                    "C": "5",
+                    "D": "6"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "What does AVG(score) return for 10, NULL and 20?",
+                "options": {
+                    "A": "15",
+                    "B": "10",
+                    "C": "30",
+                    "D": "NULL"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "Which expression returns the first non-NULL value from a, b and c?",
+                "options": {
+                    "A": "NULLIF(a, b)",
+                    "B": "COUNT(a)",
+                    "C": "COALESCE(a, b, c)",
+                    "D": "MAX(a)"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "For values 90, 90, 80 ranked in descending order, what are the RANK() results?",
+                "options": {
+                    "A": "1, 2, 3",
+                    "B": "1, 1, 3",
+                    "C": "1, 1, 2",
+                    "D": "0, 0, 2"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which expression shows each employee's department total while retaining individual rows?",
+                "options": {
+                    "A": "SUM(pay) OVER (PARTITION BY dept)",
+                    "B": "SUM(pay) GROUP BY dept",
+                    "C": "COUNT(pay) OVER ()",
+                    "D": "AVG(pay) OVER ()"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "What does SELECT SUM(amount) return over zero rows without GROUP BY?",
+                "options": {
+                    "A": "0",
+                    "B": "An empty result with no rows",
+                    "C": "An error",
+                    "D": "One row containing NULL"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "A LEFT JOIN uses WHERE right_table.status = 'paid'. What happens to unmatched left rows?",
+                "options": {
+                    "A": "They appear twice",
+                    "B": "They are kept",
+                    "C": "They are filtered out",
+                    "D": "They cause an error"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "For non-NULL x = 3, what is the SQL truth value of x NOT IN (1, NULL)?",
+                "options": {
+                    "A": "TRUE",
+                    "B": "UNKNOWN",
+                    "C": "FALSE",
+                    "D": "Syntax error"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which query finds departments with at least 5 employees?",
+                "options": {
+                    "A": "SELECT dept FROM staff WHERE COUNT(*) >= 5",
+                    "B": "SELECT dept FROM staff GROUP BY dept HAVING COUNT(*) >= 5",
+                    "C": "SELECT dept FROM staff GROUP BY dept LIMIT 5",
+                    "D": "SELECT dept FROM staff WHERE dept >= 5"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "A CROSS JOIN combines 4 rows and 5 rows. How many rows result?",
+                "options": {
+                    "A": "9",
+                    "B": "5",
+                    "C": "4",
+                    "D": "20"
+                },
+                "answer": "D"
+            }
+        ]
+    },
+    "Web Development": {
+        "Easy": [
+            {
+                "question": "What does HTML stand for?",
+                "options": {
+                    "A": "HyperText Markup Language",
+                    "B": "HighText Machine Language",
+                    "C": "HyperTool Markup Language",
+                    "D": "HomeText Markup Language"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "Which language is used to style web pages?",
+                "options": {
+                    "A": "HTML",
+                    "B": "Python",
+                    "C": "CSS",
+                    "D": "SQL"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which HTML tag creates a hyperlink?",
+                "options": {
+                    "A": "<link>",
+                    "B": "<a>",
+                    "C": "<href>",
+                    "D": "<url>"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which HTML tag displays an image?",
+                "options": {
+                    "A": "<image>",
+                    "B": "<src>",
+                    "C": "<picturefile>",
+                    "D": "<img>"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "Which CSS property changes text color?",
+                "options": {
+                    "A": "color",
+                    "B": "text-color",
+                    "C": "font-color",
+                    "D": "background-color"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "Which language commonly adds interactivity to web pages?",
+                "options": {
+                    "A": "HTML",
+                    "B": "CSS",
+                    "C": "JavaScript",
+                    "D": "SQL"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which HTML tag creates a line break?",
+                "options": {
+                    "A": "<break>",
+                    "B": "<br>",
+                    "C": "<lb>",
+                    "D": "<newline>"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which CSS selector targets an element by its ID?",
+                "options": {
+                    "A": ".",
+                    "B": "*",
+                    "C": "@",
+                    "D": "#"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "ReactJS is primarily a JavaScript what?",
+                "options": {
+                    "A": "Library",
+                    "B": "Database",
+                    "C": "Operating System",
+                    "D": "Programming Language"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "Which HTML tag creates an ordered list?",
+                "options": {
+                    "A": "<ul>",
+                    "B": "<li>",
+                    "C": "<ol>",
+                    "D": "<list>"
+                },
+                "answer": "C"
+            }
+        ],
+        "Medium": [
+            {
+                "question": "Which HTML attribute provides alternative text for an image?",
+                "options": {
+                    "A": "title",
+                    "B": "src",
+                    "C": "alt",
+                    "D": "href"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which CSS property adds space inside an element's border?",
+                "options": {
+                    "A": "padding",
+                    "B": "margin",
+                    "C": "gap",
+                    "D": "outline"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "Which JavaScript method selects the first element matching a CSS selector?",
+                "options": {
+                    "A": "getElementsByClassName()",
+                    "B": "querySelectorAll()",
+                    "C": "createElement()",
+                    "D": "querySelector()"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "Which CSS declaration enables a flex container?",
+                "options": {
+                    "A": "position: flex",
+                    "B": "display: flex",
+                    "C": "layout: flex",
+                    "D": "flex: display"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which operator checks strict equality in JavaScript?",
+                "options": {
+                    "A": "=",
+                    "B": "==",
+                    "C": "===",
+                    "D": "!="
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which HTML element groups major navigation links?",
+                "options": {
+                    "A": "<nav>",
+                    "B": "<aside>",
+                    "C": "<article>",
+                    "D": "<main>"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "Which HTTP method normally retrieves a resource without changing it?",
+                "options": {
+                    "A": "POST",
+                    "B": "GET",
+                    "C": "PATCH",
+                    "D": "DELETE"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which JavaScript method converts JSON text into a JavaScript value?",
+                "options": {
+                    "A": "JSON.stringify()",
+                    "B": "JSON.read()",
+                    "C": "JSON.convert()",
+                    "D": "JSON.parse()"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "Which CSS rule applies styles based on screen width?",
+                "options": {
+                    "A": "@import",
+                    "B": "@keyframes",
+                    "C": "@media",
+                    "D": "@font-face"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "Which React Hook adds local state to a function component?",
+                "options": {
+                    "A": "useState",
+                    "B": "useEffect",
+                    "C": "useRef",
+                    "D": "useMemo"
+                },
+                "answer": "A"
+            }
+        ],
+        "Hard": [
+            {
+                "question": "A box has width: 200px, padding: 10px, border: 2px solid and box-sizing: border-box. What is its content width?",
+                "options": {
+                    "A": "200px",
+                    "B": "180px",
+                    "C": "176px",
+                    "D": "224px"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "What does JavaScript evaluate typeof null to?",
+                "options": {
+                    "A": "'null'",
+                    "B": "'object'",
+                    "C": "'undefined'",
+                    "D": "'number'"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which CSS selector has the highest specificity among these?",
+                "options": {
+                    "A": "div.card",
+                    "B": ".card.active",
+                    "C": "div",
+                    "D": "#card"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "What does event.preventDefault() do for a cancelable browser event?",
+                "options": {
+                    "A": "Cancels the default action",
+                    "B": "Stops all propagation",
+                    "C": "Removes the listener",
+                    "D": "Deletes the target"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "What happens when fetch() receives a normal HTTP 404 response?",
+                "options": {
+                    "A": "It always rejects immediately",
+                    "B": "It returns null",
+                    "C": "It resolves with a Response whose ok is false",
+                    "D": "It retries automatically"
+                },
+                "answer": "C"
+            },
+            {
+                "question": "In JavaScript, synchronous code logs A, schedules a zero-delay timer to log B, schedules a resolved Promise callback to log C, then logs D. What is the order?",
+                "options": {
+                    "A": "A B C D",
+                    "B": "A D C B",
+                    "C": "A D B C",
+                    "D": "A C D B"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which cookie attribute prevents JavaScript from reading the cookie through document.cookie?",
+                "options": {
+                    "A": "Secure",
+                    "B": "SameSite",
+                    "C": "Path",
+                    "D": "HttpOnly"
+                },
+                "answer": "D"
+            },
+            {
+                "question": "In React, which key best preserves item identity when a list is reordered?",
+                "options": {
+                    "A": "A stable unique item ID",
+                    "B": "The array index",
+                    "C": "A new random number each render",
+                    "D": "The same string for every item"
+                },
+                "answer": "A"
+            },
+            {
+                "question": "What does [1, 2, 3].map(x => x * 2).filter(x => x > 3) return in JavaScript?",
+                "options": {
+                    "A": "[2, 4, 6]",
+                    "B": "[4, 6]",
+                    "C": "[6]",
+                    "D": "[2, 3]"
+                },
+                "answer": "B"
+            },
+            {
+                "question": "Which pair of URLs has the same origin?",
+                "options": {
+                    "A": "https://a.test and http://a.test",
+                    "B": "https://a.test and https://b.test",
+                    "C": "https://a.test/x and https://a.test/y",
+                    "D": "https://a.test and https://a.test:8080"
+                },
+                "answer": "C"
+            }
+        ]
+    }
+}
