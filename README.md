@@ -1,47 +1,82 @@
-# QuizMaster
+# 🐍 Python Beginner Projects
 
-Practice Python, SQL and web development in the terminal. Choose a subject and a difficulty level, answer ten randomized multiple-choice questions, and review your score and elapsed time.
+A collection of beginner-friendly Python projects developed to
+strengthen programming fundamentals, logical thinking,
+problem-solving and practical application development skills.
 
-## Run the quiz
+## 🎯 Objectives
 
-Use Python 3.8 or later. The project uses only the standard library. Open a terminal in the folder containing `main.py` and `questions.json`, then run
+- Strengthen Python programming fundamentals.
+- Improve logical thinking and problem-solving.
+- Practice data structures and algorithms.
+- Understand file handling and data persistence.
+- Develop clean, modular and reusable code.
+- Gain hands-on experience with Git and GitHub.
+
+## 📂 Projects
+
+| No. | Project | Concepts Covered | Status |
+| --- | --- | --- | --- |
+| 01 | [QuizMaster](./01-QuizMaster/) | Functions, JSON, Randomization, File Handling | ✅ Completed |
+| 02 | Tic Tac Toe Multiplayer | 2D Lists, Game Logic, Loops | ⏳ Upcoming |
+| 03 | Task Management Application | CRUD Operations, JSON | ⏳ Upcoming |
+| 04 | Personal Expense Tracker | Data Processing, CSV, Datetime | ⏳ Upcoming |
+| 05 | File Organizer | OS, Pathlib, Automation | ⏳ Upcoming |
+
+## 🛠️ Technologies and Tools
+
+- Python 3
+- Visual Studio Code
+- Git
+- GitHub
+- JSON
+- CSV
+
+## 📚 Concepts Covered
+
+- Variables and Data Types
+- Conditional Statements
+- Loops
+- Lists, Tuples, Sets and Dictionaries
+- Functions and Modular Programming
+- Exception Handling
+- File Handling
+- Sorting and Searching
+- Unit Testing
+- Version Control
+
+## 🚀 How to Run
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/VyshnaviDondapati/Python-Beginner-Projects.git
+```
+
+### 2. Navigate to the repository
+
+```bash
+cd Python-Beginner-Projects
+```
+
+### 3. Navigate to the project folder
+
+```bash
+cd 01-QuizMaster
+```
+
+### 4. Run the Python application
 
 ```bash
 python main.py
 ```
 
-Enter a player name, select a subject, then choose Easy, Medium or Hard. Answer with A, B, C or D. Lowercase letters work too. Invalid answers prompt you to try again.
+## 📈 Learning Progress
 
-## How scoring works
+- [x] QuizMaster
+- [ ] Tic Tac Toe Multiplayer
+- [ ] Task Management Application
+- [ ] Personal Expense Tracker
+- [ ] File Organizer
 
-- Each correct answer earns one point. A wrong answer shows the correct option.
-- The stopwatch starts when the quiz begins. There is no time limit.
-- After each round, use 1 to replay, 2 to change subject, 3 to change difficulty or 4 to exit.
-- Choose 5 to see the top ten players for the current subject and difficulty. Each player gets one entry. Higher percentages rank first, with shorter times breaking ties.
-- Choose 6 to review all your attempts, newest first.
-
-## Local scores
-
-QuizMaster creates `scores.json` beside the program after the first completed quiz. Names are case-insensitive. Players using the same name share history on that computer. Use a distinct nickname if you share the folder.
-
-The Git ignore rules exclude saved scores and temporary score files. Keep the folder writable. If a saved file is damaged, the program reports the error and leaves the original file intact.
-
-## Edit the question bank
-
-The 90 questions in `questions.json` are grouped by subject and difficulty. Each group starts with ten questions. A round uses every question in the chosen group once. To keep ten questions per round, replace an existing entry with a new one following this format.
-
-```json
-{
-    "question": "What does len('quiz') return?",
-    "options": {"A": "3", "B": "4", "C": "5", "D": "6"},
-    "answer": "B"
-}
-```
-
-## Run the tests
-
-```bash
-python -m unittest -v
-```
-
-The tests use temporary storage. They cover all nine quizzes, input validation, replay, timing, history, ranking, performance ratings and protection of damaged score files.
+[GitHub Profile](https://github.com/VyshnaviDondapati)
