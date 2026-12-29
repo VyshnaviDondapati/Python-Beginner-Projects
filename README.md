@@ -18,7 +18,7 @@ problem-solving and practical application development skills.
 | No. | Project | Concepts Covered | Status |
 | --- | --- | --- | --- |
 | 01 | [QuizMaster](./01-QuizMaster/) | Functions, JSON, Randomization, File Handling | ✅ Completed |
-| 02 | Tic Tac Toe Multiplayer | 2D Lists, Game Logic, Loops | ⏳ Upcoming |
+| 02 | [Tic Tac Toe Multiplayer](./02-Tic-Tac-Toe/) | 2D Lists, Game Logic, JSON, Unit Testing | ✅ Completed |
 | 03 | Task Management Application | CRUD Operations, JSON | ⏳ Upcoming |
 | 04 | Personal Expense Tracker | Data Processing, CSV, Datetime | ⏳ Upcoming |
 | 05 | File Organizer | OS, Pathlib, Automation | ⏳ Upcoming |
@@ -74,7 +74,7 @@ python main.py
 ## 📈 Learning Progress
 
 - [x] QuizMaster
-- [ ] Tic Tac Toe Multiplayer
+- [x] Tic Tac Toe Multiplayer
 - [ ] Task Management Application
 - [ ] Personal Expense Tracker
 - [ ] File Organizer

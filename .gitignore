@@ -3,3 +3,5 @@ scores.tmp
 __pycache__/
 *.py[cod]
 .venv/
+history.json
+history.tmp
